@@ -1,0 +1,320 @@
+\chapter{Scelta dei dispositivi di protezione}
+L'impianto elettrico deve essere protetto contro l'insorgere delle sovracorrenti, definite come qualsiasi corrente di intensità superiore alla portata nominale del cavo. Per assicurare tale protezione vengono impiegati interruttori automatici o fusibili.
+
+Le sovracorrenti si distinguono in due tipologie fondamentali a seconda della causa scatenante:
+\begin{itemize}
+    \item \textbf{Corrente di sovraccarico} $\rightarrow$ sovracorrente che si stabilisce in un circuito elettricamente sano, generalmente di entità modesta ma persistente nel tempo.
+    \item \textbf{Corrente di corto circuito} $\rightarrow$ sovracorrente originata da un guasto di impedenza trascurabile tra due conduttori a differente potenziale in servizio ordinario, caratterizzata da valori di corrente notevolmente superiori rispetto alle condizioni di funzionamento nominale.
+\end{itemize}
+Mentre il corto circuito richiede una tempestiva interruzione per limitare le sollecitazioni elettrodinamiche e termiche estreme, le correnti di sovraccarico inducono sollecitazioni termiche cumulative; pertanto, la loro pericolosità dipende congiuntamente dall'intensità della corrente e dalla durata di permanenza nel conduttore.
+
+\section{Caratteristiche dei dispositivi}
+
+\subsection{Interruttori automatici}
+L'interruttore automatico è un dispositivo di manovra e protezione in grado di aprire autonomamente il circuito sotto carico o in presenza di guasto su comando dei propri sganciatori interni, secondo una definita curva tempo-corrente (tipica del relè magnetotermico).
+
+I parametri operativi e temporali dell'interruttore automatico comprendono:
+\begin{itemize}
+    \item \textbf{Tempo di intervento (o di apertura)} $\rightarrow$ intervallo di tempo intercorrente tra l'istante in cui la corrente raggiunge il valore di funzionamento dello sganciatore e l'istante in cui i contatti dell'interruttore risultano completamente separati su tutti i poli.
+    \item \textbf{Sganciatore termico} $\rightarrow$ dispositivo sensibile alle sovracorrenti di modesta entità, il quale comanda l'apertura con tempi inversamente proporzionali all'intensità di corrente.
+    \item \textbf{Sganciatore magnetico} $\rightarrow$ dispositivo per correnti di elevata intensità (cortocircuiti), il quale provoca l'apertura istantanea dell'interruttore senza ritardo intenzionale.
+    \item \textbf{Corrente convenzionale di non intervento ($I_{nf}$)} $\rightarrow$ valore specificato di corrente che, in condizioni stabilite, non provoca l'intervento dell'interruttore entro un intervallo di tempo convenzionale prefissato.
+    \item \textbf{Corrente convenzionale di intervento ($I_f$)} $\rightarrow$ valore specificato di corrente che determina l'apertura dell'interruttore entro l'intervallo di tempo convenzionale prefissato.
+    \item \textbf{Tempo convenzionale di intervento} $\rightarrow$ orizzonte temporale garantito entro il quale il dispositivo deve intervenire se attraversato dalla corrente convenzionale di intervento; per gli interruttori ad uso domestico e similare è convenzionalmente posto pari a 1 ora.
+    \item \textbf{Porta dell'interruttore} $\rightarrow$ vincolo geometrico sulla caratteristica tempo-corrente, la quale, in corrispondenza della quota temporale definita dal tempo convenzionale di intervento, deve transitare internamente all'intervallo compreso tra la corrente di non intervento $I_{nf}$ e la corrente di intervento $I_f$.
+\end{itemize}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.6\linewidth]{immagini/dimensionamento_protezioni1}
+\end{figure}
+
+I valori normativi delle correnti convenzionali per interruttori non regolabili e regolabili sono riassunti nella seguente tabella:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Tipologia interruttore} & $I_{nf}$ & $I_f$ & \textbf{Tempo convenzionale} \\
+\hline
+Non regolabili (CEI 23-3), corrente $I_N$ & $1{,}13 \, I_N$ & $1{,}45 \, I_N$ & 1 h \\
+\hline
+Regolabili (CEI 17-5), corrente $I_r \le 63\text{ A}$ & $1{,}05 \, I_r$ & $1{,}35 \, I_r$ & 1 h \\
+\hline
+Regolabili (CEI 17-5), corrente $I_r > 63\text{ A}$ & $1{,}05 \, I_r$ & $1{,}25 \, I_r$ & 2 h \\
+\hline
+\end{tabular}
+\end{center}
+
+\newpage
+\subsection{Fusibili}
+Il fusibile è un apparecchio di protezione che realizza l'apertura del circuito mediante la fusione di un elemento conduttore opportunamente calibrato, provocata dall'effetto Joule della sovracorrente. Analogamente all'interruttore automatico, il tempo di fusione (o di prearco) decresce rapidamente al crescere della corrente circolante.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.5\linewidth]{immagini/dimensionamento_protezioni2}
+\end{figure}
+
+I valori delle correnti convenzionali di non fusione $I_{nf}$ e di fusione $I_f$ per i fusibili sono definiti in funzione della corrente nominale $I_N$:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+$I_N$ & $I_{nf}$ & $I_f$ & \textbf{Tempo convenzionale} \\
+\hline
+$4\text{ A} < I_N \le 10\text{ A}$ & $1{,}5 \, I_N$ & $1{,}9 \, I_N$ & 1 h \\
+\hline
+$10\text{ A} < I_N \le 25\text{ A}$ & $1{,}4 \, I_N$ & $1{,}75 \, I_N$ & 1 h \\
+\hline
+$25\text{ A} < I_N \le 63\text{ A}$ & $1{,}3 \, I_N$ & $1{,}6 \, I_N$ & 1 h \\
+\hline
+$63\text{ A} < I_N \le 100\text{ A}$ & $1{,}3 \, I_N$ & $1{,}6 \, I_N$ & 2 h \\
+\hline
+$100\text{ A} < I_N \le 160\text{ A}$ & $1{,}2 \, I_N$ & $1{,}6 \, I_N$ & 2 h \\
+\hline
+$160\text{ A} < I_N \le 400\text{ A}$ & $1{,}2 \, I_N$ & $1{,}6 \, I_N$ & 3 h \\
+\hline
+$400\text{ A} < I_N$ & $1{,}2 \, I_N$ & $1{,}6 \, I_N$ & 4 h \\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Scelta della protezione contro il sovraccarico}
+L'apparecchiatura di protezione contro il sovraccarico può essere posizionata in un punto qualsiasi del circuito, poiché in un circuito elettricamente sano la corrente di sovraccarico fluisce identica lungo tutti i tratti in serie della conduttura.
+
+I parametri caratteristici da coordinare sono:
+\begin{itemize}
+    \item \textbf{$I_B$} $\rightarrow$ corrente di impiego del circuito in condizioni di servizio ordinario.
+    \item \textbf{$I_N$} $\rightarrow$ corrente nominale del dispositivo di protezione (o corrente di regolazione $I_r$).
+    \item \textbf{$I_Z$} $\rightarrow$ portata del cavo nelle condizioni di posa specificate.
+    \item \textbf{$I_{nf}$} $\rightarrow$ corrente convenzionale di non intervento.
+    \item \textbf{$I_f$} $\rightarrow$ corrente convenzionale di intervento.
+\end{itemize}
+
+\newpage
+Il dispositivo di protezione contro il sovraccarico deve soddisfare due esigenze fondamentali:
+\begin{itemize}
+    \item Condurre con continuità la corrente di impiego $I_B$ senza generare scatti non previsti durante il normale esercizio.
+    \item Impedire la circolazione prolungata di correnti superiori alla portata ammissibile $I_Z$ del cavo.
+\end{itemize}
+Ne consegue il vincolo preliminare:
+\[ I_B \le I_N \le I_Z \]
+
+In relazione alle soglie convenzionali $I_{nf}$ e $I_f$, il comportamento del dispositivo sull'orizzonte del tempo convenzionale (pari ad 1 ora) si suddivide in tre zone:
+\begin{itemize}
+    \item Per correnti $I \le I_{nf}$: il dispositivo sicuramente non interviene entro il tempo convenzionale.
+    \item Per correnti comprese tra $I_{nf}$ e $I_f$: zona di incertezza, in cui il dispositivo può intervenire o non intervenire.
+    \item Per correnti $I \ge I_f$: il dispositivo interviene con certezza entro il tempo convenzionale.
+\end{itemize}
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{immagini/dimensionamento_protezioni3}
+\end{figure}
+
+La definizione della relazione ottimale tra $I_N$, $I_f$, $I_B$ e $I_Z$ prevede il confronto tra tre differenti approcci metodologici:
+\begin{enumerate}
+    \item \textbf{Scelta con $I_N = I_Z$ (criterio a favore dell'economia):}
+    Tale impostazione consente di massimizzare lo sfruttamento del cavo portando la corrente nominale del dispositivo al limite della portata. Tuttavia, essendo la corrente di intervento $I_f$ sensibilmente maggiore di $I_N$, si crea una fascia di correnti di sovraccarico superiori a $I_Z$ (nell'intervallo tra $I_Z$ e $I_f$) per le quali l'intervento entro il tempo convenzionale non è garantito. Il cavo può quindi rimanere sottoposto a un sovraccarico prolungato con grave decadimento termico, compromettendo la sicurezza dell'impianto.
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.5\linewidth]{immagini/dimensionamento_protezioni4}
+    \end{figure}
+    
+    \item \textbf{Scelta con $I_f = I_Z$ (criterio a favore della sicurezza):}
+    Imponendo la corrente di sicuro intervento pari alla portata del cavo, nessuna corrente superiore a $I_Z$ può permanere per un tempo indefinito.
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.5\linewidth]{immagini/dimensionamento_protezioni5}
+    \end{figure}
+    \newpage
+    Questa condizione tutela pienamente il cavo, ma introduce due criticità applicative:
+    \begin{itemize}
+    	\item Poiché $I_N < I_f = I_Z$ e dovendo garantire $I_B \le I_N$, il margine tra la corrente d'impiego $I_B$ e la portata $I_Z$ aumenta considerevolmente, costringendo ad un forte sottoutilizzo della capacità di trasporto del conduttore.
+    	\item Per correnti comprese tra $I_N$ e $I_f$, che non costituiscono una condizione di sovraccarico per il cavo ($I < I_Z$), il dispositivo si trova nella zona di incertezza e può intervenire intempestivamente, interrompendo il servizio ordinario in modo ingiustificato.
+    \end{itemize}
+    
+    \item \textbf{Compromesso normativo:}
+    Il quadro normativo stabilisce una soluzione di compromesso tra economia d'esercizio e sicurezza dell'isolamento, consentendo a $I_f$ di superare moderatamente la portata $I_Z$, purché non oltrepassi un coefficiente limite prefissato:
+    \[ I_f \le 1{,}45 \, I_Z \]
+    In questo modo si permette alla corrente di impiego $I_B$ di avvicinarsi a $I_Z$ senza compromettere la stabilità termica del cavo per sovraccarichi prolungati.
+    \begin{figure}[H]
+    	\centering
+    	\includegraphics[width=0.5\linewidth]{immagini/dimensionamento_protezioni6}
+    \end{figure}
+\end{enumerate}
+
+In accordo con le norme tecniche vigenti, una conduttura elettrica risulta protetta contro il sovraccarico se il dispositivo soddisfa congiuntamente le due disuguaglianze:
+\[ I_B \le I_N \le I_Z \]
+\[ I_f \le 1{,}45 \, I_Z \]
+
+Per i \textbf{fusibili}, il rapporto tra la corrente convenzionale di fusione $I_f$ e la corrente nominale $I_N$ varia in relazione alla taglia del dispositivo. Il valore minimo di tale rapporto, assunto per correnti nominali $I_N \ge 25\text{ A}$, risulta pari a 1,6:
+\[ \frac{I_f}{I_N} \ge 1{,}6 \implies I_f = 1{,}6 \, I_N \]
+Sostituendo tale valore limite nella seconda condizione normativa ($I_f \le 1{,}45\, I_Z$), si ricava la prescrizione operativa per la corrente nominale del fusibile:
+\[ 1{,}6 \, I_N \le 1{,}45 \, I_Z \implies I_N \le \frac{1{,}45}{1{,}6} \, I_Z \]
+
+\section{Scelta della protezione contro il corto circuito}
+A differenza del dispositivo contro il sovraccarico, l'apparecchiatura di protezione contro il corto circuito deve essere collocata tassativamente all'inizio del circuito. Tale posizionamento deriva dal fatto che, a fronte di un guasto a impedenza nulla, la corrente di corto circuito si richiude direttamente nel punto di guasto bypassando l'eventuale conduttura a valle; un dispositivo installato a valle del punto di corto circuito non verrebbe percorso dalla corrente di guasto e non potrebbe intervenire.
+
+I requisiti che il dispositivo di protezione contro il corto circuito deve soddisfare sono:
+\begin{itemize}
+    \item Possedere un potere di interruzione (o potere di apertura) non inferiore al valore efficace della corrente di corto circuito simmetrica presunta nel punto di installazione.
+    \item Intervenire con una rapidità tale da evitare che l'isolante del conduttore raggiunga la massima temperatura ammissibile di corto circuito $\theta_m$ (temperatura di rammollimento).
+    \item Possedere un potere di chiusura non inferiore al valore di picco della massima corrente di corto circuito presunta nel punto di installazione.
+\end{itemize}
+
+\subsection{Calcolo delle correnti di corto circuito presunte}
+Per dimensionare e verificare il dispositivo di protezione occorre valutare la corrente di corto circuito presunta in corrispondenza del punto di installazione (a monte, punto A) e al termine della linea (a valle, punto B).
+
+Facendo riferimento al circuito equivalente alimentato dalla tensione stellata $E$, con impedenza della rete di alimentazione $R_R + j X_R$ e impedenza longitudinale del cavo $R_L + j X_L$:
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.7\linewidth]{immagini/dimensionamento_protezioni7}
+\end{figure}
+\begin{itemize}
+    \item \textbf{Corrente massima di corto circuito ($I_k^A$)} $\rightarrow$ calcolata per un guasto trifase franco nel punto A, immediatamente a valle dell'interruttore di protezione:
+    \[ I_k^A = \frac{E}{\sqrt{R_R^2 + X_R^2}} \]
+    \item \textbf{Corrente minima di corto circuito ($I_k^B$)} $\rightarrow$ calcolata per un guasto in fondo alla linea protetta (punto B):
+    \[ I_k^B = \frac{E}{\sqrt{(R_R + R_L)^2 + (X_R + X_L)^2}} \]
+\end{itemize}
+
+\subsection{Ipotesi adiabatica e bilancio termico del cavo}
+Data l'elevata rapidità di estinzione del corto circuito ad opera dei dispositivi di manovra e protezione, è lecito assumere che il calore generato per effetto Joule dalla corrente di guasto non abbia il tempo di disperdersi verso l'ambiente esterno attraverso l'isolante. Si assume pertanto l'ipotesi adiabatica, in base alla quale l'intera quota di energia termica dissipata nel conduttore va ad incrementarne direttamente la temperatura. Tale ipotesi è a vantaggio di sicurezza (cautelativa), in quanto trascura lo scambio termico verso l'esterno sovrastimando il riscaldamento del cavo.
+
+Si considerano i seguenti parametri del conduttore:
+\begin{itemize}
+    \item \textbf{$\rho$} $\rightarrow$ resistività del materiale conduttore.
+    \item \textbf{$l$} $\rightarrow$ lunghezza della conduttura.
+    \item \textbf{$S$} $\rightarrow$ sezione retta del conduttore.
+    \item \textbf{$c$} $\rightarrow$ calore specifico medio riferito all'unità di volume del metallo conduttore.
+    \item \textbf{$i$} $\rightarrow$ corrente istantanea di cortocircuito.
+    \item \textbf{$dt$} $\rightarrow$ intervallo temporale infinitesimo.
+    \item \textbf{$d\theta$} $\rightarrow$ incremento elementare di temperatura del conduttore.
+\end{itemize}
+
+L'equazione infinitesima di bilancio termico esprime l'uguaglianza tra l'energia dissipata per effetto Joule e l'energia termica assorbita dal materiale:
+\[ R \, i^2 \, dt = V_c \, c \, d\theta \]
+dove $R = \rho \frac{l}{S}$ rappresenta la resistenza del tratto di cavo e $V_c = S \cdot l$ il relativo volume. Sostituendo si ottiene:
+\[ \rho \frac{l}{S} i^2 \, dt = S \cdot l \cdot c \, d\theta \implies \rho \frac{1}{S} i^2 \, dt = S \cdot c \, d\theta \]
+
+Definendo:
+\begin{itemize}
+    \item \textbf{$t_i$} $\rightarrow$ tempo di interruzione, ossia l'intervallo temporale impiegato dal dispositivo per estinguere completamente la corrente di corto circuito.
+    \item \textbf{$\theta_i$} $\rightarrow$ temperatura iniziale del conduttore all'istante di innesco del guasto.
+    \item \textbf{$\theta_f$} $\rightarrow$ temperatura finale raggiunta dal conduttore al termine dell'interruzione ($\theta_f \le \theta_m$).
+\end{itemize}
+Integrando l'equazione differenziale a variabili separate tra l'istante $t = 0$ e $t = t_i$:
+\[ \int_{0}^{t_i} i^2 \, dt = c \, S^2 \int_{\theta_i}^{\theta_f} \frac{d\theta}{\rho} \]
+
+A causa dell'elevata escursione termica che caratterizza il transitorio di cortocircuito, la resistività $\rho$ non può essere assunta costante, ma varia linearmente con la temperatura secondo la legge:
+\[ \rho = \rho_0 (1 + \alpha \theta) \]
+dove $\rho_0$ indica la resistività del metallo a $0\,^\circ\text{C}$ e $\alpha$ il rispettivo coefficiente di variazione termica.
+
+Sostituendo la relazione nell'integrale si ottiene:
+\[ \int_{0}^{t_i} i^2 \, dt = \frac{c \, S^2}{\rho_0} \int_{\theta_i}^{\theta_f} \frac{d\theta}{1 + \alpha \theta} \]
+In tale espressione, il membro sinistro rappresenta l'azione termica impressa dalla corrente di corto circuito, mentre il membro destro dipende unicamente dalle proprietà fisiche del cavo e dalle temperature limite.
+
+Operando la sostituzione di variabile $y = 1 + \alpha \theta$, da cui $dy = \alpha \, d\theta$ e $d\theta = \frac{dy}{\alpha}$, il secondo membro viene integrato analiticamente:
+\[ \int_{\theta_i}^{\theta_f} \frac{d\theta}{1 + \alpha \theta} = \frac{1}{\alpha} \int_{1 + \alpha \theta_i}^{1 + \alpha \theta_f} \frac{dy}{y} = \frac{1}{\alpha} \ln\left( \frac{1 + \alpha \theta_f}{1 + \alpha \theta_i} \right) \]
+
+Qualora il cavo raggiunga la temperatura di rammollimento per una durata massima di 1 secondo, la vita utile del conduttore subisce una riduzione stimabile nello $0{,}1\%$.
+
+\subsection{Energia specifica passante e tollerabile}
+Ipotizzando la condizione operativa più severa, in cui il guasto insorge quando il cavo lavora alla massima temperatura di servizio permanente ($\theta_i = \theta_s$ a fronte di $i = I_Z$) e ammettendo che al termine dell'interruzione la temperatura raggiunga il valore limite di rammollimento ($\theta_f = \theta_m$), l'integrale della corrente risulta vincolato superiormente:
+\[ \int_{0}^{t_i} i^2 \, dt \le K^2 S^2 \]
+con il coefficiente $K^2$ definito come:
+\[ K^2 = \frac{c}{\alpha \rho_0} \ln\left( \frac{1 + \alpha \theta_m}{1 + \alpha \theta_i} \right) \]
+
+I termini che compongono la disuguaglianza fondamentale assumono precisi significati fisici:
+\begin{itemize}
+    \item \textbf{Integrale di Joule (energia passante o energia specifica, $\int_{0}^{t_i} i^2 \, dt$)} $\rightarrow$ grandezza rappresentativa dell'energia termica che transita attraverso il dispositivo di protezione prima della completa estinzione del cortocircuito. È definita energia specifica in quanto rapportata all'unità di resistenza; corrisponde fisicamente all'energia che si dissiperebbe per effetto Joule all'interno di un resistore di resistenza unitaria ($1\,\Omega$).
+    \item \textbf{Energia specifica tollerabile dal cavo ($K^2 S^2$)} $\rightarrow$ massima energia per unità di resistenza che la conduttura può assorbire in condizioni adiabatiche senza che l'isolante oltrepassi la temperatura di rammollimento $\theta_m$, determinata dalle proprietà del conduttore ($c, \rho_0, \alpha$), dalla sezione $S$, dall'isolante ($\theta_m$) e dalla temperatura iniziale $\theta_i$.
+\end{itemize}
+
+Le proprietà fisiche dell'energia specifica tollerabile comprendono:
+\begin{itemize}
+    \item \textbf{Dipendenza quadratica dalla sezione} $\rightarrow$ l'energia tollerabile cresce proporzionalmente a $S^2$, poiché l'aumento della sezione comporta contemporaneamente la riduzione della resistenza ohmica (minore sviluppo di calore) e l'incremento della capacità termica volumica del cavo ($V_c \cdot c$).
+    \item \textbf{Indipendenza dalle condizioni di posa} $\rightarrow$ in virtù dell'ipotesi adiabatica, durante il breve transitorio di corto circuito lo scambio termico verso l'ambiente esterno è trascurabile, rendendo $K^2 S^2$ del tutto indipendente dal tipo di installazione.
+\end{itemize}
+
+I valori normalizzati del coefficiente $K$ in funzione della combinazione tra tipo di conduttore e isolante (secondo le prescrizioni della Norma CEI 64-8) nell'ipotesi iniziale di temperatura a regime $\theta_i = \theta_s$ sono riportati nella seguente tabella:
+\begin{center}
+	\begin{tabular}{|p{0.65\textwidth}|c|c|}
+		\hline
+		\textbf{Natura dell'isolante} & \textbf{Rame} & \textbf{Alluminio} \\
+		\hline
+		PVC ($\theta_0 = 70\,^\circ\text{C}$; $\theta_{qf} = 160\,^\circ\text{C}$) & 115 & 74 \\
+		\hline
+		Gomma naturale ($\theta_0 = 60\,^\circ\text{C}$; $\theta_f = 220\,^\circ\text{C}$), gomma butilica ($\theta_0 = 85\,^\circ\text{C}$; $\theta_f = 220\,^\circ\text{C}$) & 135 & 87 \\
+		\hline
+		Gomma etilenpropilenica, polietilene reticolato ($\theta_0 = 85\,^\circ\text{C}$; $\theta_f = 250\,^\circ\text{C}$) & 146 & 94 \\
+		\hline
+	\end{tabular}
+\end{center}
+
+Nel caso in cui le giunzioni siano realizzate mediante saldatura a stagno, si devono impiegare tassativamente i valori di $K$ indicati per l'isolamento in PVC, poiché la giunzione saldata non sarebbe in grado di sopportare le sollecitazioni termiche associate a temperature superiori.
+
+I parametri fisici dei principali materiali metallici impiegati per i conduttori sono indicati nella tabella seguente:
+
+\begin{center}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Materiale} & $\alpha\ [^\circ\text{C}^{-1}]$ & $c\ [\text{J}/(^\circ\text{C}\cdot\text{mm}^3)]$ & $\rho_0\ [\Omega\cdot\text{mm}]$ \\
+\hline
+Rame & $4{,}25 \cdot 10^{-3}$ & $3{,}45 \cdot 10^{-3}$ & $15{,}89 \cdot 10^{-6}$ \\
+\hline
+Alluminio & $4{,}38 \cdot 10^{-3}$ & $2{,}5 \cdot 10^{-3}$ & $25{,}98 \cdot 10^{-6}$ \\
+\hline
+Piombo & $4{,}34 \cdot 10^{-3}$ & $1{,}45 \cdot 10^{-3}$ & $196{,}88 \cdot 10^{-6}$ \\
+\hline
+Acciaio & $4{,}95 \cdot 10^{-3}$ & $3{,}8 \cdot 10^{-3}$ & $125{,}56 \cdot 10^{-6}$ \\
+\hline
+\end{tabular}
+\end{center}
+
+\subsection{Verifica della protezione per fusibili e interruttori}
+La conformità della protezione dal corto circuito richiede che la curva dell'energia specifica passante dal dispositivo si mantenga inferiore o uguale alla retta orizzontale rappresentativa dell'energia specifica tollerabile dal cavo $K^2 S^2$.
+
+\subsubsection{Protezione mediante fusibile}
+Nel caso del fusibile, l'energia passante decresce monotonicamente al crescere della corrente di cortocircuito per effetto della rapidità di fusione dell'elemento a correnti elevate.
+L'intersezione tra la retta costante $K^2 S^2$ e la curva caratteristica del fusibile individua un punto critico a cui corrisponde la corrente $I_m$.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.37\linewidth]{immagini/dimensionamento_protezioni8}
+\end{figure}
+
+Il cavo risulta protetto contro il cortocircuito per tutte le correnti $I \ge I_m$. Ai fini della sicurezza dell'impianto, occorre verificare che la minima corrente di corto circuito presunta nel circuito sia maggiore di $I_m$:
+\[ I_{k,\min} > I_m \]
+Nelle reti di distribuzione, la minima corrente di cortocircuito $I_{k,\min}$ corrisponde a:
+\begin{itemize}
+    \item Cortocircuito bifase franco (fase--fase) localizzato in fondo alla linea, per sistemi trifase senza neutro.
+    \item Cortocircuito monofase franco (fase--neutro) localizzato in fondo alla linea, per sistemi trifase con conduttore di neutro.
+\end{itemize}
+
+\subsubsection{Protezione mediante interruttore automatico}
+Per gli interruttori automatici, la curva dell'energia specifica passante manifesta un tratto iniziale decrescente per correnti moderate, seguito da una risalita alle correnti più intense dovuta al tempo proprio minimo di separazione meccanica dei contatti e alla durata dell'arco elettrico.
+L'intersezione della caratteristica dell'interruttore con la retta dell'energia tollerabile $K^2 S^2$ individua due punti critici distinti, corrispondenti alle correnti limite $I_p$ e $I_q$.
+\begin{figure}[H]
+	\centering
+	\includegraphics[width=0.4\linewidth]{immagini/dimensionamento_protezioni9}
+\end{figure}
+
+Il cavo risulta termicamente protetto per tutti i valori di guasto compresi nell'intervallo $[I_p, I_q]$. La verifica progettuale impone pertanto il soddisfacimento della doppia condizione:
+\begin{itemize}
+    \item La massima corrente di corto circuito presunta (guasto trifase franco immediatamente a valle dell'interruttore) deve risultare inferiore a $I_q$:
+    \[ I_{k,\max} < I_q \]
+    \item La minima corrente di corto circuito presunta (guasto trifase in fondo alla linea) deve risultare superiore a $I_p$:
+    \[ I_{k,\min} > I_p \]
+\end{itemize}
+
+Qualora il dispositivo di protezione (fusibile o interruttore automatico) sia coordinato e dimensionato per assicurare anche la protezione contro il sovraccarico, la verifica alla minima corrente di corto circuito ($I_{k,\min} > I_m$ oppure $I_{k,\min} > I_p$) non è necessaria. Per correnti inferiori alle soglie $I_m$ o $I_p$, infatti, l'intervento garantito dal relè termico per le condizioni di sovraccarico impedisce che il conduttore raggiunga la temperatura massima di cortocircuito $\theta_m$.
+
+\section{Coordinamento dei sistemi di protezione}
+Il coordinamento tra dispositivi di protezione disposti in serie lungo la rete di distribuzione ha lo scopo di garantire la selettività, circoscrivendo il fuori servizio alla sola porzione di circuito direttamente interessata dal guasto.
+
+\subsection{Selettività amperometrica}
+La selettività in corrente si fonda sulla differenziazione delle soglie di intervento delle protezioni disposte a monte e a valle:
+\begin{itemize}
+    \item Per la protezione contro il sovraccarico, le caratteristiche tempo-corrente dei relè termici delle protezioni in serie non devono intersecarsi sovrapponendo i relativi diagrammi.
+    \item Per la protezione contro il corto circuito, la corrente di intervento dello sganciatore magnetico di ciascuna protezione posta a monte deve essere maggiore della corrente di corto circuito presunta calcolata nel punto di installazione delle protezioni situate a valle.
+    \item A causa delle tolleranze costruttive sui valori di scatto dei relè magnetici e del modesto scarto tra le correnti di guasto nei differenti nodi di installazione lungo la linea, la selettività esclusivamente amperometrica non sempre può essere conseguita.
+\end{itemize}
+
+\subsection{Selettività cronometrica}
+La selettività in tempi viene realizzata introducendo un ritardo intenzionale nella temporizzazione di intervento dello sganciatore della protezione installata a monte. In questo modo, a parità di corrente di guasto rilevata, il dispositivo di valle interviene ed estingue l'anomalia prima che la protezione di monte impartisca il comando di apertura, preservando la continuità di alimentazione della restante porzione di impianto.
